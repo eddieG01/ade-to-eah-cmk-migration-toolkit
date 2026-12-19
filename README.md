@@ -228,3 +228,7 @@ Pull requests welcome. Please test against non-production VMs before submitting 
 ## License
 
 MIT — See [LICENSE](LICENSE) for details.
+
+## Authors
+
+Rakesh Ponna and Edgar Garcia
